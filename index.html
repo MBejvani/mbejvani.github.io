@@ -1,46 +1,612 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <!-- Page setup -->
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <title>Mohammad Bejvani</title>
-    <meta name="description" content="Mohammad Bejvani's Personal Homepage" />
-    <meta name="author" content="Mohammad Bejvani" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"/>
-    <link rel="icon" type="image/png" href="./files/logo.png" />
-    <!-- Stylesheets -->
-    <!-- Reset default styles and add support for google fonts -->
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css" rel="stylesheet" type="text/css" />
-    <link href="http://fonts.googleapis.com/css?family=Roboto" rel="stylesheet" type="text/css" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500&display=swap" rel="stylesheet" />
-    <!--for icons-->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />  
-    <!-- Custom styles -->
-    <link href="style.css" rel="stylesheet" type="text/css" />
-    <!-- jQuery -->
-    <script src="https://code.jquery.com/jquery-3.4.1.min.js" integrity="sha256-CSXorXvZcTkaix6Yvo6HppcZGetbYMGWSFlBw8HfCJo=" crossorigin="anonymous"></script>   
-    <!-- Want to add Bootstrap? -->
-    <!-- Visit: https://getbootstrap.com/docs/4.3/getting-started/introduction/ -->
-  </head>
-    <body>
-    <div class="card">
-      <img src="./files/photo.jpg" />
-      <div>
+<!DOCTYPE html>
+<!-- This site was created with Wowchemy. https://www.wowchemy.com -->
+<!-- Last Published: December 31, 2025 --><html lang="en-us" >
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="generator" content="Wowchemy 5.7.0 for Hugo" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin /> 
+      <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Roboto+Mono&family=Roboto:wght@400;700&display=swap">
+      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Roboto+Mono&family=Roboto:wght@400;700&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="https://mbejvani.github.io/css/vendor-bundle.min.047268c6dd09ad74ba54a0ba71837064.css" media="print" onload="this.media='all'">
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.2/css/academicons.min.css" integrity="sha512-KlJCpRsLf+KKu2VQa5vmRuClRFjxc5lXO03ixZt82HZUk41+1I0bD8KBSA0fY290ayMfWYI9udIqeOWSu1/uZg==" crossorigin="anonymous" media="print" onload="this.media='all'">
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.7.1/dist/leaflet.min.css" integrity="" crossorigin="anonymous" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="https://mbejvani.github.io/css/wowchemy.b4a0fa6ad2d8a81408cac3b434813fa8.css" />    
+    <link rel="stylesheet" href="https://mbejvani.github.io/css/libs/chroma/dracula.min.css" title="hl-light" media="print" onload="this.media='all'" >
+    <link rel="stylesheet" href="https://mbejvani.github.io/css/libs/chroma/github-dark.min.css" title="hl-dark" media="print" onload="this.media='all'" disabled>
+  <meta name="google-site-verification" content="6_Qxa8Fxafxq5-CCJ1ABDkkr14rWwPrgmyfzR_wusKE" />
+  <meta name="author" content="Mohammad Bejvani" />
+<meta name="description" content="Mohammad Bejvani personal website." />
+  <link rel="alternate" hreflang="de" href="https://mbejvani.github.io/de/" />
+
+  <link rel="alternate" hreflang="fa" href="https://mbejvani.github.io/fa/" />
+
+<link rel="alternate" hreflang="en-us" href="https://mbejvani.github.io/" />
+<link rel="canonical" href="https://mbejvani.github.io/" />
+  <link rel="manifest" href="https://mbejvani.github.io/manifest.webmanifest" />
+
+
+
+<link rel="icon" type="image/png" href="https://mbejvani.github.io/media/icon_hua6ea50ac1e7d6c97b2bdc61d61b09274_89624_32x32_fill_lanczos_center_3.png" />
+<link rel="apple-touch-icon" type="image/png" href="https://mbejvani.github.io/media/icon_hua6ea50ac1e7d6c97b2bdc61d61b09274_89624_180x180_fill_lanczos_center_3.png" />
+
+<meta name="theme-color" content="#1565c0" />
+
+
+<meta property="twitter:card" content="summary" />
+<meta property="twitter:image" content="https://mbejvani.github.io/media/icon_hua6ea50ac1e7d6c97b2bdc61d61b09274_89624_512x512_fill_lanczos_center_3.png" />
+<meta property="og:site_name" content="Mohammad Bejvani" />
+<meta property="og:url" content="https://mbejvani.github.io/" />
+<meta property="og:title" content="Mohammad Bejvani" />
+<meta property="og:description" content="Mohammad Bejvani personal website." /><meta property="og:image" content="https://hamedmehranfar.github.io/media/icon_hua6ea50ac1e7d6c97b2bdc61d61b09274_89624_512x512_fill_lanczos_center_3.png" /><meta property="og:locale" content="en-us" />
+
+  
+    <meta property="og:updated_time" content="2023-09-25T00:00:00&#43;00:00" />
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://mbejvani.github.io/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  },
+  "url": "https://mbejvani.github.io/"
+}
+</script>
+
+
+  
+    <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+  
+
+  
+  
+    <link rel="alternate" href="https://mbejvani.github.io/index.xml" type="application/rss+xml" title="Hamed Mehranfar" />
+  
+
+  <title>Mohammad Bejvani</title>
+</head>
+
+
+<body id="top" data-spy="scroll" data-offset="70" data-target="#navbar-main" class="page-wrapper   " data-wc-page-id="3976528693a0108357f4928017600865" >
+
+    
+  
+  <script src="https://mbejvani.github.io/js/wowchemy-init.min.ec9d49ca50e4b80bdb08f0417a28ed84.js"></script>
+
+  
+
+
+<aside class="search-modal" id="search">
+  <div class="container">
+    <section class="search-header">
+
+      <div class="row no-gutters justify-content-between mb-3">
+        <div class="col-6">
+          <h1>Search</h1>
+        </div>
+        <div class="col-6 col-search-close">
+          <a class="js-search" href="#" aria-label="Close"><i class="fas fa-times-circle text-muted" aria-hidden="true"></i></a>
+        </div>
+      </div>
+
+      <div id="search-box">
+        
+        <input name="q" id="search-query" placeholder="Search..." autocapitalize="off"
+        autocomplete="off" autocorrect="off" spellcheck="false" type="search" class="form-control"
+        aria-label="Search...">
+        
+      </div>
+
+      
+    </section>
+    <section class="section-search-results">
+
+      <div id="search-hits">
+        
+      </div>
+
+    </section>
+  </div>
+</aside>
+
+
+
+  <div class="page-header header--fixed">
+
+
+<header>
+  <nav class="navbar navbar-expand-lg navbar-light compensate-for-scrollbar" id="navbar-main">
+    <div class="container-xl">
+
+      
+      <div class="d-none d-lg-inline-flex">
+        <a class="navbar-brand" href="https://mbejvani.github.io/">Mohammad Bejvani</a>
+      </div>
+      
+
+      
+      <button type="button" class="navbar-toggler" data-toggle="collapse"
+              data-target="#navbar-content" aria-controls="navbar-content" aria-expanded="false" aria-label="Toggle navigation">
+      <span><i class="fas fa-bars"></i></span>
+      </button>
+      
+
+      
+      <div class="navbar-brand-mobile-wrapper d-inline-flex d-lg-none">
+        <a class="navbar-brand" href="https://mbejvani.github.io/">Mohammad Bejvani</a>
+      </div>
+      
+
+      
+      
+      <div class="navbar-collapse main-menu-item collapse justify-content-start" id="navbar-content">
+
+        
+        <ul class="navbar-nav d-md-inline-flex">
+
+          <li class="nav-item">
+            <a class="nav-link " href="https://mbejvani.github.io/#about" data-target="#about"><span>Home</span></a>
+          </li>
+
+          
+  
+          
+
+          <li class="nav-item">
+            <a class="nav-link " href="https://mbejvani.github.io/#posts" data-target="#posts"><span>Posts</span></a>
+          </li>
+
+          
+
+          <li class="nav-item">
+            <a class="nav-link " href="https://mbejvani.github.io/#talks" data-target="#talks"><span>Talks</span></a>
+          </li>
+
+                
+
+          <li class="nav-item">
+            <a class="nav-link " href="https://mbejvani.github.io/#supervision" data-target="#supervision"><span>Supervision</span></a>
+          </li>
+
+                  
+
+          <li class="nav-item">
+            <a class="nav-link " href="https://mbejvani.github.io/#projects" data-target="#projects"><span>Projects</span></a>
+          </li>
+
+                  
+              
+            
+          
+
+          <li class="nav-item">
+            <a href="https://scholar.google.com/citations?user=lYZrnVIAAAAJ&hl=en">Publications</a>
+          </li>
+          
+
+          <li class="nav-item">
+            <a class="nav-link " href="https://mbejvani.github.io/#contact" data-target="#contact"><span>Contact</span></a>
+          </li>
+
+          
+          
+          <li class="nav-item">
+            <a class="nav-link " href="https://mbejvani.github.io/uploads/CV.pdf"><span>CV</span></a>
+          </li>
+
+          
+        </ul>
+      </div>
+
+      <ul class="nav-icons navbar-nav flex-row ml-auto d-flex pl-md-2">
+
+        
+        
+          
+            
+            <li class="nav-item d-none d-lg-inline-flex">
+              <a class="nav-link" href="https://mbejvani.github.io/"  aria-label="">
+                <i class="fas fa-" aria-hidden="true"></i>
+              </a>
+            </li>
+          
+
+        
+        <li class="nav-item">
+          <a class="nav-link js-search" href="#" aria-label="Search"><i class="fas fa-search" aria-hidden="true"></i></a>
+        </li>
+
+        
+        <li class="nav-item dropdown theme-dropdown">
+          <a href="#" class="nav-link" data-toggle="dropdown" aria-haspopup="true" aria-label="Display preferences">
+            <i class="fas fa-moon" aria-hidden="true"></i>
+          </a>
+          <div class="dropdown-menu">
+            <a href="#" class="dropdown-item js-set-theme-light">
+              <span>Light</span>
+            </a>
+            <a href="#" class="dropdown-item js-set-theme-dark">
+              <span>Dark</span>
+            </a>
+            <a href="#" class="dropdown-item js-set-theme-auto">
+              <span>Automatic</span>
+            </a>
+          </div>
+        </li>
+        
+        
+
+      </ul>
+
+    </div>
+  </nav>
+</header>
+
+
+  </div>
+
+  <div class="page-body">
+    
+
+
+<span class="js-widget-page d-none"></span>
+
+
+
+
+<section id="about" class="home-section wg-about-biography  "  >
+ <div class="home-section-bg " >
+   
+ </div>
+  <div class="container">
+
+  
+
+    
+
+
+<div class="row">
+  <div class="col-12 col-lg-4">
+    <div id="profile">
+
+      
+      
+      <img class="avatar avatar-circle"
+           width="270" height="270"
+           src="https://mbejvani.github.io/authors/admin/avatar_hu0b8c87a989b975f6bb3b10463e6b7720_26136_270x270_fill_q75_lanczos_center.jpg" alt="Hamed Mehranfar">
+      
+
+      <div class="portrait-title">
+
         <h2>Mohammad Bejvani</h2>
-        <h3>Geophysicist | Developer | Data Analyst</h3>
-        <p>
-          Data processing and scientific coding mostly in Geophysics and Data Science.
-        </p>
-        <button><a href="https://mbejvani.github.io/bejvani-homepage">Welcome</button>
+
+        <h3>Geophysicist</h3>
+
+        
+        <h3>
+          <a href="https://www.szu.ch/" target="_blank" rel="noopener">
+          <span>SZU AG</span>
+          </a>
+        </h3>
+        
+      </div>
+
+      <ul class="network-icon" aria-hidden="true">
+        
+        
+            
+        <li>
+          <a href="https://mbejvani.github.io/#contact"  aria-label="envelope">
+            <i class="fas fa-envelope big-icon"></i>
+          </a>
+        </li>
+        
+                
+        <li>
+          <a href="https://mbejvani.github.io/"  aria-label="">
+            <i class="fas fa- big-icon"></i>
+          </a>
+        </li>
+        
+             
+          
+        
+        <li>
+          <a href="https://scholar.google.com/citations?user=lYZrnVIAAAAJ&hl=en" target="_blank" rel="noopener" aria-label="graduation-cap">
+            <i class="fas fa-graduation-cap big-icon"></i>
+          </a>
+        </li>
+        
+               
+        <li>
+          <a href="https://github.com/MBejvani" target="_blank" rel="noopener" aria-label="github">
+            <i class="fab fa-github big-icon"></i>
+          </a>
+        </li>
+        
+        
+            
+          
+        
+        <li>
+          <a href="https://linkedin.com/in/mohammadbejvani" target="_blank" rel="noopener" aria-label="linkedin">
+            <i class="fab fa-linkedin big-icon"></i>
+          </a>
+        </li>
+        
+
+          
+        
+        <li>
+          <a href="https://mbejvani.github.io/uploads/CV.pdf"  aria-label="cv">
+            <i class="ai ai-cv big-icon"></i>
+          </a>
+        </li>
+        
+      </ul>
+
+    </div>
+  </div>
+  <div class="col-12 col-lg-8">
+
+    
+    <h1>Biography</h1>
+
+    
+    <div class="article-style">
+      <p>I am an infrastructure asset manager with special focus on engineering structures and railways at Sihltal Zürich Uetliberg Bahn. I earned my Dr. Sc. ETH Zurich degree in 2024 for my research at the <a href="https://im.ibi.ethz.ch/en/" target="_blank" rel="noopener">Chair of Infrastructure Management</a> on the use of digitalization to improve railway asset management with a close collaboration with <a href="https://company.sbb.ch/en/home.html" target="_blank" rel="noopener">Swiss Federal Railways (SBB)</a>.</p>
+<p>I also obtained a MSc. in railway transportation engineering from <a href="http://www.iust.ac.ir/en" target="_blank" rel="noopener">Iran University of Science and Technology (IUST)</a> in 2019 with a focus on railway operations management, where i had the chance to work on a national project funded by <a href="https://www.rai.ir/" target="_blank" rel="noopener">Iranian National Railway Company (RAI)</a> in order to increase the efficiency of mineral cargo transportation. Before starting my PhD, after graduation, I had a chance to experiance the indutry by working at <a href="https://rpseir.com/en/" target="_blank" rel="noopener">RailPardaz Seir</a> company for a year.</p>
+<p style="text-align: justify;">Although I am no longer actively involved in academic research, I am still passionate about new research topics and willing to collaborate as much as my time allows. My academic interests include The use of mathematical optimization to improve infrastructure management, the use of technologies and methods such as data analysis, learning models, large language models, and computer vision to provide better decision support in the railway context.</p>
+
+    </div>
+    
+
+    <div class="row">
+
+      
+      <div class="col-md-5">
+        <div class="section-subheading">Interests</div>
+        <ul class="ul-interests fa-ul mb-0">
+          
+          <li>
+            <i class="fa-li fa-solid fa-book"></i>
+            Infrastructure Management
+          </li>
+          
+          <li>
+            <i class="fa-li fa-solid fa-book"></i>
+            Railway Systems
+          </li>
+          
+          <li>
+            <i class="fa-li fa-solid fa-book"></i>
+            Interventions Planing
+          </li>
+          
+        </ul>
+      </div>
+      
+
+      
+      <div class="col-md-7">
+        <div class="section-subheading">Education</div>
+        <ul class="ul-edu fa-ul mb-0">
+          
+          <li>
+            <i class="fa-li fa-solid fa-graduation-cap"></i>
+            <div class="description">
+              <p class="course">Dr. Sc. ETH Zurich in Civil engineering, 2024</p>
+              <p class="institution">ETH Zürich</p>
+            </div>
+          </li>
+          
+          <li>
+            <i class="fa-li fa-solid fa-graduation-cap"></i>
+            <div class="description">
+              <p class="course">MSc. in Railway transportation engineering, 2019</p>
+              <p class="institution">Iran university of science and technology</p>
+            </div>
+          </li>
+          
+          <li>
+            <i class="fa-li fa-solid fa-graduation-cap"></i>
+            <div class="description">
+              <p class="course">BSc. in Industrial engineering, 2015</p>
+              <p class="institution">Ferdowsi university of Mashhad</p>
+            </div>
+          </li>
+          
+        </ul>
+      </div>
+      
+
+    </div>
+  </div>
+</div>
+
+
+  
+
+  </div>
+</section>
+
+
+<section id="contact" class="home-section wg-contact  "  >
+ <div class="home-section-bg " >
+   
+ </div>
+  <div class="container">
+
+  
+    <div class="row  ">
+    
+      
+        <div class="section-heading col-12 col-lg-4 mb-3 mb-lg-0 d-flex flex-column align-items-center align-items-lg-start">
+          <h1 class="mb-0">Contact</h1>
+          
+        </div>
+      
+    
+  
+
+<div class="col-12 col-lg-8">
+  <p>Should you wish to contact me, please do not hesitate to reach out.</p>
+
+  
+
+  <ul class="fa-ul">
+
+    
+    <li>
+      <i class="fa-li fas fa-envelope fa-2x" aria-hidden="true"></i>
+      <span id="person-email"><a href="mailto:mohamadbejvani@gmail.com">hamed.mehranfar@outlook.com</a></span>
+    </li>
+    
+
+    
+
+    
+    
+      
+      <li>
+        <i class="fa-li fas fa-map-marker fa-2x" aria-hidden="true"></i>
+        <span id="person-address">SZU AG, Zürich, Swizterland </span>
+      </li>
+    
+
+    
+
+    
+    <li>
+      <i class="fa-li fas fa-clock fa-2x" aria-hidden="true"></i>
+      <span>Monday and Friday 08:00-10:00 AM &amp; 03:00-04:30 PM</span>
+    </li>
+    
+
+    
+
+    
+    
+
+  </ul>
+
+  
+
+</div>
+
+
+  
+    </div>
+  
+
+  </div>
+</section>
+
+
+
+
+  </div>
+
+
+  
+
+
+<script src="https://mbejvani.github.io/js/vendor-bundle.min.938a3a7554cd9f6602290411f64d2617.js"></script>
+
+
+
+
+  
+    <script src="https://cdn.jsdelivr.net/npm/imagesloaded@5.0.0/imagesloaded.pkgd.min.js" integrity="sha256-htrLFfZJ6v5udOG+3kNLINIKh2gvoKqwEhHYfTTMICc=" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/gh/metafizzy/isotope@v3.0.6/dist/isotope.pkgd.min.js" integrity="sha512-Zq2BOxyhvnRFXu0+WE6ojpZLOU2jdnqbrM1hmVdGzyeCa1DgM3X5Q4A/Is9xA1IkbUeDd7755dNNI/PzSf2Pew==" crossorigin="anonymous"></script>
+  
+
+  
+  
+
+  
+
+
+
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/leaflet@1.7.1/dist/leaflet.min.js" integrity="" crossorigin="anonymous"></script>
+
+
+
+
+
+
+
+
+  
+  <script id="search-hit-fuse-template" type="text/x-template">
+    <div class="search-hit" id="summary-{{key}}">
+      <div class="search-hit-content">
+        <div class="search-hit-name">
+          <a href="{{relpermalink}}">{{title}}</a>
+          <div class="article-metadata search-hit-type">{{type}}</div>
+          <p class="search-hit-description">{{snippet}}</p>
+        </div>
       </div>
     </div>
+  </script>
+  
+    <script src="https://cdn.jsdelivr.net/gh/krisk/Fuse@v3.2.1/dist/fuse.min.js" integrity="sha512-o38bmzBGX+hD3JHWUFCDA09btWaqrNmoJ3RXLlrysA7PP01Kgs4UlE4MhelE1v5dJR3+cxlR4qQlotsW7jKsnw==" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/gh/julmot/mark.js@8.11.1/dist/jquery.mark.min.js" integrity="sha512-mhbv5DqBMgrWL+32MmsDOt/OAvqr/cHimk6B8y/bx/xS88MVkYGPiVv2ixKVrkywF2qHplNRUvFsAHUdxZ3Krg==" crossorigin="anonymous"></script>
+  
 
-    <!-- Load additional JS scripts here -->
-    <script type="text/javascript" src="script.js"></script>
-    
-  </body>
+
+
+<script id="page-data" type="application/json">{"use_headroom":false}</script>
+
+
+
+<script src="mbejvani.github.io/en/js/wowchemy.min.2945731fa88332cb0ec33cf47d29879f.js"></script>
+
+
+
+  <script src="mbejvani.github.io/js/wowchemy-map.a26e9d2f7238ba5b868384f1c5bc6477.js" type="module"></script>
+
+
+
+
+  
+<div id="modal" class="modal fade" role="dialog">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Cite</h5>
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body">
+        
+        <pre><code></code></pre>
+      </div>
+      <div class="modal-footer">
+        <a class="btn btn-outline-primary my-1 js-copy-cite" href="#" target="_blank">
+          <i class="fas fa-copy"></i> Copy
+        </a>
+        <a class="btn btn-outline-primary my-1 js-download-cite" href="#" target="_blank">
+          <i class="fas fa-download"></i> Download
+        </a>
+        <div id="modal-error"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+  <script src="https://mbejvani.github.io/js/wowchemy-publication.68f8d7090562ca65fc6d3cb3f8f2d2cb.js" type="module"></script>
+
+
+</body>
 </html>
